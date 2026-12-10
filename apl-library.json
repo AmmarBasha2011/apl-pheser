@@ -3,7 +3,7 @@
  "package": "pheser",
  "version": "1.0.0",
  "title": "مكتبة pheser للغة APL",
- "description": "مكتبة pheser للغة APL. كلمات عربية للغة APL تلف حزمة pheser.",
+ "description": "تنقية بيانات صور EXIF وحمايتها بأسماء عربية: الفحص والتنقيح والتصدير.",
  "entry": "pheser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
